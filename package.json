@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.547",
+    "@remotion/effects": "^4.0.547",
+    "@remotion/three": "^4.0.547",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.547",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "@types/three": "^0.170.0",
+    "typescript": "5.5.4"
+  },
+  "name": "motionface-popup-book",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "render:v4": "remotion render src/index.ts PopUpBookV4 --output=./motionface-popup-book-v4.mp4 --codec=h264 --overwrite --is-production=false --timeout=120000",
+    "render:v2": "remotion render src/index.ts PopUpBookV2 --output=./motionface-popup-book-v2.mp4 --codec=h264 --overwrite --is-production=false",
+    "render:v1": "remotion render src/index.ts PopUpBookV1 --output=./motionface-popup-book-v1.mp4 --codec=h264 --overwrite --is-production=false"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
